@@ -10,31 +10,15 @@
     },
     {
       "id": "r",
-      "texto": "escribo reglas"
+      "texto": "gano dinero"
     },
     {
       "id": "s",
-      "texto": "hay arbol"
+      "texto": "es de noche"
     },
     {
       "id": "t",
-      "texto": "estudio"
-    },
-    {
-      "id": "u",
-      "texto": "trabajo"
-    },
-    {
-      "id": "v",
-      "texto": "estaré cansado"
-    },
-    {
-      "id": "w",
-      "texto": "Llueve"
-    },
-    {
-      "id": "x",
-      "texto": "hace sol"
+      "texto": "veo la luna"
     }
   ],
   "reglas": [
@@ -56,78 +40,42 @@
     },
     {
       "id": "R2",
-      "texto": "Si no escribo reglas, no hay arbol.",
-      "expresion": "(¬r → ¬s)",
+      "texto": "Si voy a trabajar, entonces gano dinero.",
+      "expresion": "(q → r)",
       "ast": [
         "→",
         [
-          "¬",
-          [
-            "atomo",
-            "escribo reglas"
-          ]
+          "atomo",
+          "voy a trabajar"
         ],
         [
-          "¬",
-          [
-            "atomo",
-            "hay arbol"
-          ]
+          "atomo",
+          "gano dinero"
         ]
       ]
     },
     {
       "id": "R3",
-      "texto": "Si estudio y trabajo, estaré cansado.",
-      "expresion": "((t ∧ u) → v)",
+      "texto": "Es de día.",
+      "expresion": "p",
       "ast": [
-        "→",
-        [
-          "∧",
-          [
-            "atomo",
-            "estudio"
-          ],
-          [
-            "atomo",
-            "trabajo"
-          ]
-        ],
-        [
-          "atomo",
-          "estaré cansado"
-        ]
+        "atomo",
+        "Es de día"
       ]
     },
     {
       "id": "R4",
-      "texto": "Si es de día, entonces voy a trabajar.",
-      "expresion": "(p → q)",
+      "texto": "Si es de noche entonces veo la luna",
+      "expresion": "(s → t)",
       "ast": [
         "→",
         [
           "atomo",
-          "es de día"
+          "es de noche"
         ],
         [
           "atomo",
-          "voy a trabajar"
-        ]
-      ]
-    },
-    {
-      "id": "R5",
-      "texto": "Llueve o hace sol.",
-      "expresion": "(w ∨ x)",
-      "ast": [
-        "∨",
-        [
-          "atomo",
-          "Llueve"
-        ],
-        [
-          "atomo",
-          "hace sol"
+          "veo la luna"
         ]
       ]
     }
